@@ -80,7 +80,7 @@ If you find that there is functionality missing or bugs in the release version, 
 
 There are two active branches on the Paho Java git repository, ```master``` which is used to produce stable releases, and ```develop``` where active development is carried out. By default cloning the git repository will download the ```master``` branch, to build from ```develop``` make sure you switch to the remote branch: ``` git checkout -b develop remotes/origin/develop ```
 
-Run `mvn package -DskipTests` from the repository root to build with Maven. The Gradle launcher in this checkout lacks both its wrapper JAR and properties file. Changing its executable bit alone will still leave the build unable to start.
+With JDK 8 selected, run `mvn package -DskipTests` from the repository root. The Gradle launcher in this checkout lacks both its wrapper JAR and properties file. Changing its executable bit alone will still leave the build unable to start.
 
 This will build the client library without running the tests. The jars for the library, source and javadoc can be found in the following directories:
 ```
